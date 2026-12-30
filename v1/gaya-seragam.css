@@ -1,4 +1,4 @@
-/* PAKET GAYA SERAGAM 1.2
+/* PAKET GAYA SERAGAM 1.3
    Satu sumber warna, tombol, kotak, pil, grafik, dan ikon untuk semua aplikasi Apps Script dan situs GitHub.
    Semua nama diawali gs- atau --gs- sehingga tidak bertabrakan dengan gaya milik aplikasi.
    Berkas ini tidak mengubah tag HTML mana pun. Aplikasi lama memakainya lewat blok jembatan, halaman baru lewat kelas gs-. */
@@ -52,8 +52,8 @@
   --gs-ceri-tepi:0 -1px 0 0 #E3B3BE,0 1px 0 0 #DFADB9,0 0 0 1px #D79EAC,0 4px 5px -3px rgba(0,0,0,.16);--gs-ceri-teks:#A81539;
   --gs-hapus:linear-gradient(180deg,#DD4A6C 0,#DD4A6C 1px,#CB2149 2.5px,#CF264E 48%,#CF264E calc(100% - 2.5px),#DD4A6C calc(100% - 1px));--gs-hapus-sentuh:#D93359;--gs-hapus-tekan:#B81A3F;
   --gs-hapus-tepi:0 -1px 0 0 #A81A3C,0 1px 0 0 #A5193A,0 0 0 1px #9A1535,0 4px 5px -3px rgba(0,0,0,.16);--gs-hapus-teks:#FFFFFF;
-  --gs-aktif:linear-gradient(180deg,#E4F29B 0,#E4F29B 1px,#D6E97C 2.5px,#D9EB82 48%,#D9EB82 calc(100% - 2.5px),#E4F29B calc(100% - 1px));--gs-aktif-sentuh:#DFF08B;--gs-aktif-tekan:#C9DD6B;
-  --gs-aktif-tepi:0 -1px 0 0 #C5D57C,0 1px 0 0 #BFD074,0 0 0 1px #B3C566;--gs-aktif-teks:#1E1E1E;
+  --gs-aktif:radial-gradient(120% 90% at 18% -20%,#fff 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,.78),rgba(226,233,240,.5) 52%,rgba(250,252,255,.82));--gs-aktif-sentuh:radial-gradient(120% 90% at 18% -20%,#fff 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,.78),rgba(226,233,240,.5) 52%,rgba(250,252,255,.82));--gs-aktif-tekan:radial-gradient(120% 90% at 18% -20%,#fff 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,.78),rgba(226,233,240,.5) 52%,rgba(250,252,255,.82));
+  --gs-aktif-tepi:inset 0 0 0 1px rgba(40,60,80,.17),inset 0 2px 1px -.5px #fff,inset 0 -2px 1px -.5px rgba(255,255,255,.95),inset 9px 0 9px -9px rgba(80,110,140,.38),inset -9px 0 9px -9px rgba(80,110,140,.38),inset 0 -9px 12px -9px rgba(80,110,140,.3),0 9px 14px -10px rgba(30,50,70,.38);--gs-aktif-teks:#222222;
   --gs-pilih:linear-gradient(180deg,#E4F29B 0,#E4F29B 1px,#D6E97C 2.5px,#D9EB82 48%,#D9EB82 calc(100% - 2.5px),#E4F29B calc(100% - 1px));--gs-pilih-sentuh:#DFF08B;--gs-pilih-tekan:#C9DD6B;
   --gs-pilih-tepi:0 -1px 0 0 #C5D57C,0 1px 0 0 #BFD074,0 0 0 1px #B3C566;--gs-pilih-teks:#1E1E1E;
   --gs-diam:linear-gradient(180deg,#FFFFFF 0,#FFFFFF 1px,#F6F6F6 2.5px,#F9F9F9 48%,#F9F9F9 calc(100% - 2.5px),#FFFFFF calc(100% - 1px));--gs-diam-sentuh:#FFFFFF;--gs-diam-tekan:#EDEDED;
@@ -122,8 +122,8 @@
   --gs-ceri-tepi:0 -1px 0 0 #6A2A3B,0 1px 0 0 #FF9DB3,0 0 0 1px #AD5E71,inset 0 1px 0 0 #3D0C19,inset 0 -1px 0 0 #B22A4B;--gs-ceri-teks:#FFF1F4;
   --gs-hapus:radial-gradient(ellipse 80% 54% at 50% 112%,#FFA3B7 0,#F03B66 32%,#B41C41 66%,transparent 100%),linear-gradient(180deg,#3D0815,#8E1531);--gs-hapus-sentuh:radial-gradient(ellipse 92% 68% at 50% 112%,#FFA3B7 0,#F03B66 32%,#B41C41 66%,transparent 100%),linear-gradient(180deg,#3D0815,#8E1531);--gs-hapus-tekan:radial-gradient(ellipse 68% 36% at 50% 112%,#FFA3B7 0,#F03B66 32%,#B41C41 66%,transparent 100%),linear-gradient(180deg,#3D0815,#8E1531);
   --gs-hapus-tepi:0 -1px 0 0 #8F3148,0 1px 0 0 #FFB3C4,0 0 0 1px #C16C80,inset 0 1px 0 0 #5E0F22,inset 0 -1px 0 0 #DE3560;--gs-hapus-teks:#FFF6F8;
-  --gs-aktif:radial-gradient(ellipse 78% 53% at 50% 112%,#D7F08B 0,#A1DA48 32%,#49821A 66%,transparent 100%),linear-gradient(180deg,#162D07,#336212);--gs-aktif-sentuh:radial-gradient(ellipse 90% 67% at 50% 112%,#D7F08B 0,#A1DA48 32%,#49821A 66%,transparent 100%),linear-gradient(180deg,#162D07,#336212);--gs-aktif-tekan:radial-gradient(ellipse 66% 35% at 50% 112%,#D7F08B 0,#A1DA48 32%,#49821A 66%,transparent 100%),linear-gradient(180deg,#162D07,#336212);
-  --gs-aktif-tepi:0 -1px 0 0 #4D7426,0 1px 0 0 #D3F093,0 0 0 1px #89AC57,inset 0 1px 0 0 #234010,inset 0 -1px 0 0 #97CE45,0 0 16px -3px rgba(156,214,74,.42);--gs-aktif-teks:#FBFFF2;
+  --gs-aktif:radial-gradient(120% 90% at 18% -20%,rgba(255,255,255,.2) 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,.13),rgba(170,200,220,.05) 52%,rgba(255,255,255,.11));--gs-aktif-sentuh:radial-gradient(120% 90% at 18% -20%,rgba(255,255,255,.2) 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,.13),rgba(170,200,220,.05) 52%,rgba(255,255,255,.11));--gs-aktif-tekan:radial-gradient(120% 90% at 18% -20%,rgba(255,255,255,.2) 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,.13),rgba(170,200,220,.05) 52%,rgba(255,255,255,.11));
+  --gs-aktif-tepi:inset 0 0 0 1px rgba(255,255,255,.17),inset 0 1.5px 1px -.5px rgba(255,255,255,.55),inset 0 -1.5px 1px -.5px rgba(255,255,255,.26),inset 9px 0 9px -9px rgba(200,225,240,.4),inset -9px 0 9px -9px rgba(200,225,240,.4),0 9px 14px -10px #000;--gs-aktif-teks:#F1F5F5;
   --gs-pilih:linear-gradient(90deg,#0B1006,#17240B 42%,#395F16);--gs-pilih-sentuh:linear-gradient(90deg,#10170A,#21330F 42%,#49771D);--gs-pilih-tekan:linear-gradient(90deg,#080B05,#111A08 42%,#2A4710);
   --gs-pilih-tepi:-1px 0 0 0 #293A15,1px 0 0 0 #B2DE6C,0 0 0 1px #597333;--gs-pilih-teks:#DEEDC3;
   --gs-diam:transparent;--gs-diam-sentuh:rgba(255,255,255,.07);--gs-diam-tekan:rgba(255,255,255,.04);
@@ -280,7 +280,7 @@
 .gs-hapus{--gl:var(--gs-hapus);--gh:var(--gs-hapus-sentuh);--gp:var(--gs-hapus-tekan);--gt:var(--gs-hapus-tepi);--gx:var(--gs-hapus-teks)}
 .gs-baki{display:inline-flex;gap:5px;padding:5px;border-radius:99px;background:var(--gs-baki);max-width:100%;overflow-x:auto;scrollbar-width:none;box-sizing:border-box}
 .gs-tab{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 15px;border:0;border-radius:99px;background:var(--gs-diam);box-shadow:var(--gs-diam-tepi);color:var(--gs-diam-teks);font:var(--gs-tebal-tombol) 14px/1.2 var(--gs-huruf-tombol);white-space:nowrap;cursor:pointer;flex:none}
-.gs-tab.gs-aktif,.gs-tab[aria-selected=true],.gs-tab[aria-pressed=true]{background:var(--gs-aktif);box-shadow:var(--gs-aktif-tepi);color:var(--gs-aktif-teks);text-shadow:var(--gs-bayang-teks)}
+.gs-tab.gs-aktif,.gs-tab[aria-selected=true],.gs-tab[aria-pressed=true]{background:var(--gs-aktif);box-shadow:var(--gs-aktif-tepi);color:var(--gs-aktif-teks);text-shadow:var(--gs-bayang-teks);-webkit-backdrop-filter:blur(10px) saturate(1.5);backdrop-filter:blur(10px) saturate(1.5)}
 .gs-kotak{box-sizing:border-box;padding:18px;border-radius:var(--gs-sudut);background:var(--gs-kotak);box-shadow:var(--gs-kotak-tepi)}
 .gs-kotak .gs-baki{background:var(--gs-baki-dalam)}
 .gs-dalam{box-sizing:border-box;padding:14px 16px;border-radius:var(--gs-sudut-dalam);background:var(--gs-dalam);box-shadow:var(--gs-dalam-tepi)}

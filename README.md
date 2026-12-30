@@ -12,4 +12,4 @@ Satu berkas gaya (CSS) yang dipakai bersama oleh beberapa aplikasi web, supaya w
 - Mode gelap aktif saat elemen `<html>` memiliki atribut `data-gs-mode="gelap"`.
 - Perubahan kecil dilakukan di folder `v1`. Perubahan besar ditempatkan di folder baru, misalnya `v2`.
 
-Versi berkas saat ini: 1.2.
+Versi berkas saat ini: 1.3.

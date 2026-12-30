@@ -26,4 +26,4 @@ Setiap aplikasi yang memakai paket ini harus punya tombol ganti mode, di HP maup
 - Kalau halaman lupa memasang tombolnya, `gaya-mode.js` memasang satu di pojok kanan bawah.
 - Aplikasi lama yang memakai blok jembatan sudah punya skrip mode sendiri. Cukup tambahkan tombolnya.
 
-Versi berkas saat ini: 1.6.
+Versi berkas saat ini: 1.7.

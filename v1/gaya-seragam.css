@@ -1,4 +1,4 @@
-/* PAKET GAYA SERAGAM 1.6
+/* PAKET GAYA SERAGAM 1.7
    Satu sumber warna, tombol, kotak, pil, grafik, dan ikon untuk semua aplikasi Apps Script dan situs GitHub.
    Semua nama diawali gs- atau --gs- sehingga tidak bertabrakan dengan gaya milik aplikasi.
    Berkas ini tidak mengubah tag HTML mana pun. Aplikasi lama memakainya lewat blok jembatan, halaman baru lewat kelas gs-. */
@@ -56,8 +56,8 @@
   --gs-aktif-tepi:0 -1px 0 0 #C5D57C,0 1px 0 0 #BFD074,0 0 0 1px #B3C566,0 4px 5px -3px rgba(0,0,0,.16);--gs-aktif-teks:#1E1E1E;
   --gs-pilih:linear-gradient(180deg,#E4F29B 0,#E4F29B 1px,#D6E97C 2.5px,#D9EB82 48%,#D9EB82 calc(100% - 2.5px),#E4F29B calc(100% - 1px));--gs-pilih-sentuh:#DFF08B;--gs-pilih-tekan:#C9DD6B;
   --gs-pilih-tepi:0 -1px 0 0 #C5D57C,0 1px 0 0 #BFD074,0 0 0 1px #B3C566;--gs-pilih-teks:#1E1E1E;
-  --gs-diam:linear-gradient(180deg,#FFFFFF 0,#FFFFFF 1px,#F6F6F6 2.5px,#F9F9F9 48%,#F9F9F9 calc(100% - 2.5px),#FFFFFF calc(100% - 1px));--gs-diam-sentuh:#FFFFFF;--gs-diam-tekan:#EDEDED;
-  --gs-diam-tepi:0 -1px 0 0 #DEDEDE,0 1px 0 0 #D6D6D6,0 0 0 1px #C9C9C9;--gs-diam-teks:#1E1E1E;
+  --gs-diam:transparent;--gs-diam-sentuh:rgba(0,0,0,.06);--gs-diam-tekan:rgba(0,0,0,.1);
+  --gs-diam-tepi:none;--gs-diam-teks:#3A3A3A;
   /* pil dan titik status */
   --gs-pil-biru:#C3DCF6;--gs-pil-biru-ikon:#3E7FC2;--gs-pil-biru-isi:#C3DCF6;--gs-pil-biru-tepi:none;--gs-pil-biru-teks:#222222;
   --gs-pil-hijau:#C9F0D2;--gs-pil-hijau-ikon:#23884A;--gs-pil-hijau-isi:#C9F0D2;--gs-pil-hijau-tepi:none;--gs-pil-hijau-teks:#222222;

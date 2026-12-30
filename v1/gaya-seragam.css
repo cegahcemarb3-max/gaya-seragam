@@ -1,4 +1,4 @@
-/* PAKET GAYA SERAGAM 1.5
+/* PAKET GAYA SERAGAM 1.6
    Satu sumber warna, tombol, kotak, pil, grafik, dan ikon untuk semua aplikasi Apps Script dan situs GitHub.
    Semua nama diawali gs- atau --gs- sehingga tidak bertabrakan dengan gaya milik aplikasi.
    Berkas ini tidak mengubah tag HTML mana pun. Aplikasi lama memakainya lewat blok jembatan, halaman baru lewat kelas gs-. */
@@ -52,8 +52,8 @@
   --gs-ceri-tepi:0 -1px 0 0 #E3B3BE,0 1px 0 0 #DFADB9,0 0 0 1px #D79EAC,0 4px 5px -3px rgba(0,0,0,.16);--gs-ceri-teks:#A81539;
   --gs-hapus:linear-gradient(180deg,#DD4A6C 0,#DD4A6C 1px,#CB2149 2.5px,#CF264E 48%,#CF264E calc(100% - 2.5px),#DD4A6C calc(100% - 1px));--gs-hapus-sentuh:#D93359;--gs-hapus-tekan:#B81A3F;
   --gs-hapus-tepi:0 -1px 0 0 #A81A3C,0 1px 0 0 #A5193A,0 0 0 1px #9A1535,0 4px 5px -3px rgba(0,0,0,.16);--gs-hapus-teks:#FFFFFF;
-  --gs-aktif:radial-gradient(120% 90% at 18% -20%,rgba(255,255,255,.95) 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(226,243,142,.86),rgba(201,226,92,.78) 52%,rgba(228,245,150,.9));--gs-aktif-sentuh:radial-gradient(120% 90% at 18% -20%,rgba(255,255,255,.95) 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(232,247,156,.9),rgba(210,233,106,.82) 52%,rgba(234,248,164,.94));--gs-aktif-tekan:radial-gradient(120% 90% at 18% -20%,rgba(255,255,255,.95) 0,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(212,232,118,.9),rgba(186,213,74,.84) 52%,rgba(216,236,128,.92));
-  --gs-aktif-tepi:inset 0 0 0 1px rgba(110,138,28,.42),inset 0 2px 1px -.5px rgba(255,255,255,.95),inset 0 -2px 1px -.5px rgba(255,255,255,.8),inset 9px 0 9px -9px rgba(112,142,24,.5),inset -9px 0 9px -9px rgba(112,142,24,.5),inset 0 -9px 12px -9px rgba(112,142,24,.38),0 9px 14px -10px rgba(74,98,12,.5);--gs-aktif-teks:#1E1E1E;
+  --gs-aktif:linear-gradient(180deg,#E4F29B 0,#E4F29B 1px,#D6E97C 2.5px,#D9EB82 48%,#D9EB82 calc(100% - 2.5px),#E4F29B calc(100% - 1px));--gs-aktif-sentuh:#DFF08B;--gs-aktif-tekan:#C9DD6B;
+  --gs-aktif-tepi:0 -1px 0 0 #C5D57C,0 1px 0 0 #BFD074,0 0 0 1px #B3C566,0 4px 5px -3px rgba(0,0,0,.16);--gs-aktif-teks:#1E1E1E;
   --gs-pilih:linear-gradient(180deg,#E4F29B 0,#E4F29B 1px,#D6E97C 2.5px,#D9EB82 48%,#D9EB82 calc(100% - 2.5px),#E4F29B calc(100% - 1px));--gs-pilih-sentuh:#DFF08B;--gs-pilih-tekan:#C9DD6B;
   --gs-pilih-tepi:0 -1px 0 0 #C5D57C,0 1px 0 0 #BFD074,0 0 0 1px #B3C566;--gs-pilih-teks:#1E1E1E;
   --gs-diam:linear-gradient(180deg,#FFFFFF 0,#FFFFFF 1px,#F6F6F6 2.5px,#F9F9F9 48%,#F9F9F9 calc(100% - 2.5px),#FFFFFF calc(100% - 1px));--gs-diam-sentuh:#FFFFFF;--gs-diam-tekan:#EDEDED;

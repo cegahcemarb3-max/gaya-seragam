@@ -1,4 +1,4 @@
-/* PAKET GAYA SERAGAM 1.3
+/* PAKET GAYA SERAGAM 1.4
    Satu sumber warna, tombol, kotak, pil, grafik, dan ikon untuk semua aplikasi Apps Script dan situs GitHub.
    Semua nama diawali gs- atau --gs- sehingga tidak bertabrakan dengan gaya milik aplikasi.
    Berkas ini tidak mengubah tag HTML mana pun. Aplikasi lama memakainya lewat blok jembatan, halaman baru lewat kelas gs-. */
@@ -336,3 +336,20 @@ select.gs-isian{appearance:none;-webkit-appearance:none;padding-right:40px;backg
 .gs-ikon-ubah{background-image:var(--gs-ikon-ubah)}
 .gs-ikon-hapus{background-image:var(--gs-ikon-hapus)}
 :is(.gs-tombol,.gs-tab,.gs-isian):focus-visible{outline:2.5px solid var(--gs-teks);outline-offset:2px}
+
+/* ---------- tombol mode terang dan gelap, WAJIB ada di setiap aplikasi ----------
+   <button class="gs-mode" type="button" data-gs-ganti-mode aria-label="Ganti mode terang atau gelap"></button>
+   Ikon bulan tampil di mode terang, ikon matahari di mode gelap. Cara kerjanya ada di gaya-mode.js atau di skrip blok jembatan. */
+:root{
+  --gs-garis-bulan:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'/%3E%3C/svg%3E");
+  --gs-garis-matahari:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4'/%3E%3C/svg%3E");
+}
+.gs-mode{box-sizing:border-box;display:inline-flex;flex:none;align-items:center;justify-content:center;width:40px;height:40px;margin:0;padding:0;border:0;border-radius:99px;background:var(--gs-bening);box-shadow:var(--gs-bening-tepi);color:var(--gs-bening-teks);cursor:pointer}
+.gs-mode::before{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:var(--gs-garis-bulan) center/contain no-repeat;mask:var(--gs-garis-bulan) center/contain no-repeat}
+:root[data-gs-mode=gelap] .gs-mode::before{-webkit-mask-image:var(--gs-garis-matahari);mask-image:var(--gs-garis-matahari)}
+.gs-mode:active{background:var(--gs-bening-tekan)}
+@media(hover:hover){.gs-mode:hover:not(:active){background:var(--gs-bening-sentuh)}}
+.gs-mode:focus-visible{outline:2.5px solid var(--gs-teks);outline-offset:2px}
+/* cadangan: dipasang gaya-mode.js kalau halaman belum punya tombol mode */
+.gs-mode-apung{position:fixed;z-index:50;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));width:44px;height:44px}
+@media print{.gs-mode{display:none}}

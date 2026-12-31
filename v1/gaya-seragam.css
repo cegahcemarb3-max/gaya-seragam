@@ -1,4 +1,4 @@
-/* PAKET GAYA SERAGAM 1.7
+/* PAKET GAYA SERAGAM 1.8
    Satu sumber warna, tombol, kotak, pil, grafik, dan ikon untuk semua aplikasi Apps Script dan situs GitHub.
    Semua nama diawali gs- atau --gs- sehingga tidak bertabrakan dengan gaya milik aplikasi.
    Berkas ini tidak mengubah tag HTML mana pun. Aplikasi lama memakainya lewat blok jembatan, halaman baru lewat kelas gs-. */
@@ -7,7 +7,7 @@
 :root{
   --gs-huruf:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --gs-huruf-tombol:Nunito,Figtree,system-ui,sans-serif;
-  --gs-sudut:24px;--gs-sudut-dalam:18px;--gs-sudut-isian:14px;--gs-sudut-pil:99px;
+  --gs-sudut:20px;--gs-sudut-dalam:18px;--gs-sudut-isian:14px;--gs-sudut-pil:99px;
   /* dasar */
   --gs-latar:#FFFFFF;
   --gs-teks:#222222;
@@ -18,16 +18,21 @@
   --gs-isian:#FFFFFF;
   --gs-baki:linear-gradient(180deg,#D9D9D9,#E3E3E3 55%,#EAEAEA);
   --gs-baki-dalam:linear-gradient(180deg,#D6D6D6,#DFDFDF 55%,#E6E6E6);
-  --gs-kotak:linear-gradient(180deg,#FAFAFA,#EBEBEB);
-  --gs-kotak-sentuh:linear-gradient(180deg,#FFFFFF,#F1F1F1);
-  --gs-kotak-rata:#F3F3F3;
-  --gs-kotak-tepi:0 0 0 1px #FFFFFF,0 0 0 2px #E1E1E1,0 22px 40px -28px rgba(0,0,0,.16);
-  --gs-dalam:linear-gradient(180deg,#F3F3F3,#E8E8E8);
-  --gs-dalam-rata:#EDEDED;
-  --gs-dalam-tepi:0 0 0 1px #FFFFFF;
-  --gs-panel:linear-gradient(180deg,#FFFFFF,#F1F1F1);
-  --gs-panel-rata:#F8F8F8;
-  --gs-panel-tepi:0 0 0 1px #FFFFFF,0 0 0 2px #DFDFDF,0 24px 60px -14px rgba(0,0,0,.28);
+  --gs-bingkai:#F3F3F3;
+  --gs-kotak-garis:#E3E3E3;
+  --gs-kotak:linear-gradient(#FFFFFF,#FFFFFF) padding-box,linear-gradient(#F3F3F3,#F3F3F3);
+  --gs-kotak-sentuh:linear-gradient(#FAFAFA,#FAFAFA) padding-box,linear-gradient(#F3F3F3,#F3F3F3);
+  --gs-kotak-rata:#FFFFFF;
+  --gs-kotak-tepi:inset 0 0 0 4px #F3F3F3,inset 0 0 0 5px #E3E3E3;
+  --gs-polos:linear-gradient(#FFFFFF,#FFFFFF);
+  --gs-polos-sentuh:linear-gradient(#FAFAFA,#FAFAFA);
+  --gs-polos-tepi:0 0 0 1px #E3E3E3;
+  --gs-dalam:linear-gradient(#F3F3F3,#F3F3F3);
+  --gs-dalam-rata:#F3F3F3;
+  --gs-dalam-tepi:none;
+  --gs-panel:linear-gradient(#FFFFFF,#FFFFFF);
+  --gs-panel-rata:#FFFFFF;
+  --gs-panel-tepi:0 0 0 1px #E3E3E3,0 20px 50px -18px rgba(0,0,0,.22);
   --gs-tirai:rgba(34,34,34,.34);
   --gs-sorot:#DCE8CF;
   --gs-sentuh:rgba(0,0,0,.035);
@@ -66,6 +71,14 @@
   --gs-pil-kuning:#FBEEB0;--gs-pil-kuning-ikon:#A97F0C;--gs-pil-kuning-isi:#FBEEB0;--gs-pil-kuning-tepi:none;--gs-pil-kuning-teks:#222222;
   --gs-pil-persik:#FCDCC4;--gs-pil-persik-ikon:#D26A28;--gs-pil-persik-isi:#FCDCC4;--gs-pil-persik-tepi:none;--gs-pil-persik-teks:#222222;
   --gs-pil-ceri:#FBD3DB;--gs-pil-ceri-ikon:#C41E45;--gs-pil-ceri-isi:#FBD3DB;--gs-pil-ceri-tepi:none;--gs-pil-ceri-teks:#222222;
+  /* cakram: bulatan ikon di baris daftar dan judul kotak. isi, -tepi, -ikon */
+  --gs-cakram-biru:linear-gradient(180deg,#DCEBFA,#C3DCF6);--gs-cakram-biru-tepi:inset 0 0 0 1px #8BB5E0,inset 0 2.5px 2px -1px rgba(255,255,255,.72),0 5px 8px -3px rgba(62,127,194,0.34);--gs-cakram-biru-ikon:#2A5684;
+  --gs-cakram-hijau:linear-gradient(180deg,#E0F6E5,#C9F0D2);--gs-cakram-hijau-tepi:inset 0 0 0 1px #83C499,inset 0 2.5px 2px -1px rgba(255,255,255,.72),0 5px 8px -3px rgba(35,136,74,0.34);--gs-cakram-hijau-ikon:#185C32;
+  --gs-cakram-abu:linear-gradient(180deg,#EEEEEE,#E2E2E2);--gs-cakram-abu-tepi:inset 0 0 0 1px #B2B2B2,inset 0 2.5px 2px -1px rgba(255,255,255,.72),0 5px 8px -3px rgba(112,112,112,0.34);--gs-cakram-abu-ikon:#4C4C4C;
+  --gs-cakram-ungu:linear-gradient(180deg,#EFEBFC,#E3DCF9);--gs-cakram-ungu-tepi:inset 0 0 0 1px #B8AAE4,inset 0 2.5px 2px -1px rgba(255,255,255,.72),0 5px 8px -3px rgba(125,102,198,0.34);--gs-cakram-ungu-ikon:#554587;
+  --gs-cakram-kuning:linear-gradient(180deg,#FDF5D1,#FBEEB0);--gs-cakram-kuning-tepi:inset 0 0 0 1px #D9BF6B,inset 0 2.5px 2px -1px rgba(255,255,255,.72),0 5px 8px -3px rgba(169,127,12,0.34);--gs-cakram-kuning-ikon:#735608;
+  --gs-cakram-persik:linear-gradient(180deg,#FDEBDD,#FCDCC4);--gs-cakram-persik-tepi:inset 0 0 0 1px #EAAC82,inset 0 2.5px 2px -1px rgba(255,255,255,.72),0 5px 8px -3px rgba(210,106,40,0.34);--gs-cakram-persik-ikon:#8F481B;
+  --gs-cakram-ceri:linear-gradient(180deg,#FDE5EA,#FBD3DB);--gs-cakram-ceri-tepi:inset 0 0 0 1px #E4879C,inset 0 2.5px 2px -1px rgba(255,255,255,.72),0 5px 8px -3px rgba(196,30,69,0.34);--gs-cakram-ceri-ikon:#85142F;
   /* grafik: 1 untuk bagian terbesar, 6 untuk yang terkecil */
   --gs-grafik-1:#1E4013;--gs-grafik-1-teks:#FFFFFF;
   --gs-grafik-2:#31621E;--gs-grafik-2-teks:#FFFFFF;
@@ -76,28 +89,33 @@
   --gs-grafik-kisi:rgba(58,58,58,.075);--gs-grafik-garis:#222222;
   --gs-tebal-tombol:700;
 }
-@media(min-width:700px){:root{--gs-sudut:28px;--gs-sudut-dalam:20px}}
+@media(min-width:700px){:root{--gs-sudut-dalam:20px}}
 :root[data-gs-mode=gelap]{
   /* dasar */
   --gs-latar:#000000;
   --gs-teks:#DFE6E5;
   --gs-teks-2:#C0CBCC;
   --gs-teks-3:#A9B6BA;
-  --gs-garis:#1C2327;
+  --gs-garis:#2A3134;
   --gs-garis-isian:#46555B;
   --gs-isian:#050708;
   --gs-baki:#0C1012;
   --gs-baki-dalam:#040506;
-  --gs-kotak:linear-gradient(180deg,#0F1416,#0B0F11);
-  --gs-kotak-sentuh:linear-gradient(180deg,#161D20,#11171A);
-  --gs-kotak-rata:#0D1214;
-  --gs-kotak-tepi:0 -1px 0 0 #2C383D,0 0 0 1px #242E33;
-  --gs-dalam:linear-gradient(180deg,#171E21,#13191C);
-  --gs-dalam-rata:#151C1F;
-  --gs-dalam-tepi:0 0 0 1px #273237;
-  --gs-panel:linear-gradient(180deg,#0F1416,#0B0F11);
-  --gs-panel-rata:#0D1214;
-  --gs-panel-tepi:0 -1px 0 0 #2C383D,0 0 0 1px #242E33;
+  --gs-bingkai:#0D0F10;
+  --gs-kotak-garis:#262C2F;
+  --gs-kotak:linear-gradient(#15191B,#15191B) padding-box,linear-gradient(#0D0F10,#0D0F10);
+  --gs-kotak-sentuh:linear-gradient(#1B2022,#1B2022) padding-box,linear-gradient(#0D0F10,#0D0F10);
+  --gs-kotak-rata:#15191B;
+  --gs-kotak-tepi:inset 0 0 0 4px #0D0F10,inset 0 0 0 5px #262C2F;
+  --gs-polos:linear-gradient(#15191B,#15191B);
+  --gs-polos-sentuh:linear-gradient(#1B2022,#1B2022);
+  --gs-polos-tepi:0 0 0 1px #262C2F;
+  --gs-dalam:linear-gradient(#1C2123,#1C2123);
+  --gs-dalam-rata:#1C2123;
+  --gs-dalam-tepi:none;
+  --gs-panel:linear-gradient(#111415,#111415);
+  --gs-panel-rata:#111415;
+  --gs-panel-tepi:0 0 0 1px #262C2F;
   --gs-tirai:rgba(0,0,0,.72);
   --gs-sorot:#1B2B0D;
   --gs-sentuh:rgba(190,215,220,.055);
@@ -136,6 +154,14 @@
   --gs-pil-kuning:#3B3109;--gs-pil-kuning-ikon:#EACF48;--gs-pil-kuning-isi:linear-gradient(90deg,#0A0D0F 0,#211C07 38%,#6B590C 100%);--gs-pil-kuning-tepi:-1px 0 0 0 #3D340E,1px 0 0 0 #F0D955,0 0 0 1px #817329;--gs-pil-kuning-teks:#FBF0B8;
   --gs-pil-persik:#472712;--gs-pil-persik-ikon:#FFA66C;--gs-pil-persik-isi:linear-gradient(90deg,#0A0D0F 0,#26160C 38%,#84461C 100%);--gs-pil-persik-tepi:-1px 0 0 0 #472A18,1px 0 0 0 #FFBE90,0 0 0 1px #8D6246;--gs-pil-persik-teks:#FFE0CB;
   --gs-pil-ceri:#4C1625;--gs-pil-ceri-ikon:#FF86A1;--gs-pil-ceri-isi:linear-gradient(90deg,#0A0D0F 0,#290D16 38%,#8C2641 100%);--gs-pil-ceri-tepi:-1px 0 0 0 #4D1A29,1px 0 0 0 #FF9BB2,0 0 0 1px #914B5D;--gs-pil-ceri-teks:#FFD6DF;
+  /* cakram: bulatan ikon di baris daftar dan judul kotak. isi, -tepi, -ikon */
+  --gs-cakram-biru:linear-gradient(180deg,#1D3860,#162741);--gs-cakram-biru-tepi:inset 0 0 0 1px #4C78B4,inset 0 2.5px 2px -1px rgba(255,255,255,.07),0 5px 8px -3px rgba(143,190,255,0.2);--gs-cakram-biru-ikon:#8FBEFF;
+  --gs-cakram-hijau:linear-gradient(180deg,#164D28,#11341D);--gs-cakram-hijau-tepi:inset 0 0 0 1px #3F9D5C,inset 0 2.5px 2px -1px rgba(255,255,255,.07),0 5px 8px -3px rgba(98,229,136,0.2);--gs-cakram-hijau-ikon:#62E588;
+  --gs-cakram-abu:linear-gradient(180deg,#323639,#24272A);--gs-cakram-abu-tepi:inset 0 0 0 1px #6F7579,inset 0 2.5px 2px -1px rgba(255,255,255,.07),0 5px 8px -3px rgba(188,195,199,0.2);--gs-cakram-abu-ikon:#BCC3C7;
+  --gs-cakram-ungu:linear-gradient(180deg,#3C2A6A,#291D49);--gs-cakram-ungu-tepi:inset 0 0 0 1px #7E62BF,inset 0 2.5px 2px -1px rgba(255,255,255,.07),0 5px 8px -3px rgba(185,155,255,0.2);--gs-cakram-ungu-ikon:#B99BFF;
+  --gs-cakram-kuning:linear-gradient(180deg,#463A0A,#312908);--gs-cakram-kuning-tepi:inset 0 0 0 1px #937F22,inset 0 2.5px 2px -1px rgba(255,255,255,.07),0 5px 8px -3px rgba(234,207,72,0.2);--gs-cakram-kuning-ikon:#EACF48;
+  --gs-cakram-persik:linear-gradient(180deg,#552E14,#3B2110);--gs-cakram-persik-tepi:inset 0 0 0 1px #A96A3F,inset 0 2.5px 2px -1px rgba(255,255,255,.07),0 5px 8px -3px rgba(255,166,108,0.2);--gs-cakram-persik-ikon:#FFA66C;
+  --gs-cakram-ceri:linear-gradient(180deg,#5A1A2C,#3F121F);--gs-cakram-ceri-tepi:inset 0 0 0 1px #AE4963,inset 0 2.5px 2px -1px rgba(255,255,255,.07),0 5px 8px -3px rgba(255,134,161,0.2);--gs-cakram-ceri-ikon:#FF86A1;
   /* grafik: 1 untuk bagian terbesar, 6 untuk yang terkecil */
   --gs-grafik-1:#ABD254;--gs-grafik-1-teks:#0B1204;
   --gs-grafik-2:#93C047;--gs-grafik-2-teks:#0B1204;
@@ -283,6 +309,20 @@
 .gs-tab.gs-aktif,.gs-tab[aria-selected=true],.gs-tab[aria-pressed=true]{background:var(--gs-aktif);box-shadow:var(--gs-aktif-tepi);color:var(--gs-aktif-teks);text-shadow:var(--gs-bayang-teks);-webkit-backdrop-filter:blur(10px) saturate(1.5);backdrop-filter:blur(10px) saturate(1.5)}
 .gs-kotak{box-sizing:border-box;padding:18px;border-radius:var(--gs-sudut);background:var(--gs-kotak);box-shadow:var(--gs-kotak-tepi)}
 .gs-kotak .gs-baki{background:var(--gs-baki-dalam)}
+.gs-kotak:has(> .gs-judul:first-child){position:relative;isolation:isolate}
+.gs-kotak>.gs-judul:first-child{position:relative;box-sizing:border-box;display:flex;align-items:center;gap:10px;min-height:46px;margin:-18px -18px 16px;padding:7px 18px;background:var(--gs-bingkai);border-radius:var(--gs-sudut) var(--gs-sudut) 0 0;font-size:16px;font-weight:500}
+.gs-kotak>.gs-judul:first-child::before,.gs-kotak>.gs-judul:first-child::after{content:"";position:absolute;z-index:-1;top:100%;left:0;right:0;height:calc(var(--gs-sudut) - 5px);box-sizing:border-box;background:var(--gs-bingkai)}
+.gs-kotak>.gs-judul:first-child::after{left:4px;right:4px;background:var(--gs-kotak-rata);border:1px solid var(--gs-kotak-garis);border-bottom:0;border-radius:calc(var(--gs-sudut) - 4px) calc(var(--gs-sudut) - 4px) 0 0}
+.gs-polos{box-sizing:border-box;padding:16px 18px;border-radius:var(--gs-sudut);background:var(--gs-polos);box-shadow:var(--gs-polos-tepi)}
+.gs-bagian{margin-top:14px;padding-top:12px;border-top:1px solid var(--gs-garis)}
+.gs-cakram{box-sizing:border-box;display:inline-grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:var(--gs-cakram-abu);box-shadow:var(--gs-cakram-abu-tepi);color:var(--gs-cakram-abu-ikon)}
+.gs-cakram svg{width:45%;height:45%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gs-cakram-biru{background:var(--gs-cakram-biru);box-shadow:var(--gs-cakram-biru-tepi);color:var(--gs-cakram-biru-ikon)}
+.gs-cakram-hijau{background:var(--gs-cakram-hijau);box-shadow:var(--gs-cakram-hijau-tepi);color:var(--gs-cakram-hijau-ikon)}
+.gs-cakram-ungu{background:var(--gs-cakram-ungu);box-shadow:var(--gs-cakram-ungu-tepi);color:var(--gs-cakram-ungu-ikon)}
+.gs-cakram-kuning{background:var(--gs-cakram-kuning);box-shadow:var(--gs-cakram-kuning-tepi);color:var(--gs-cakram-kuning-ikon)}
+.gs-cakram-persik{background:var(--gs-cakram-persik);box-shadow:var(--gs-cakram-persik-tepi);color:var(--gs-cakram-persik-ikon)}
+.gs-cakram-ceri{background:var(--gs-cakram-ceri);box-shadow:var(--gs-cakram-ceri-tepi);color:var(--gs-cakram-ceri-ikon)}
 .gs-dalam{box-sizing:border-box;padding:14px 16px;border-radius:var(--gs-sudut-dalam);background:var(--gs-dalam);box-shadow:var(--gs-dalam-tepi)}
 .gs-langit{box-sizing:border-box;padding:18px;border-radius:var(--gs-sudut);background:var(--gs-langit);box-shadow:var(--gs-langit-tepi)}
 .gs-langit,.gs-langit small{color:var(--gs-teks)}

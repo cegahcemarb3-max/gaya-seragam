@@ -26,4 +26,10 @@ Setiap aplikasi yang memakai paket ini harus punya tombol ganti mode, di HP maup
 - Kalau halaman lupa memasang tombolnya, `gaya-mode.js` memasang satu di pojok kanan bawah.
 - Aplikasi lama yang memakai blok jembatan sudah punya skrip mode sendiri. Cukup tambahkan tombolnya.
 
-Versi berkas saat ini: 1.7.
+## Kotak dan bulatan ikon (sejak 1.8)
+
+- Kotak memakai bingkai abu muda dengan isi putih bergaris tipis: `--gs-kotak` dan `--gs-kotak-tepi`, atau kelas `gs-kotak`. Judul di dalamnya memakai `gs-judul`.
+- Kotak angka kecil tanpa bingkai: `--gs-polos` dan `--gs-polos-tepi`, atau kelas `gs-polos`.
+- Bulatan ikon: `--gs-cakram-WARNA`, `--gs-cakram-WARNA-tepi`, `--gs-cakram-WARNA-ikon`, atau kelas `gs-cakram gs-cakram-WARNA`. Warnanya biru, hijau, abu, ungu, kuning, persik, dan ceri.
+
+Versi berkas saat ini: 1.8.
